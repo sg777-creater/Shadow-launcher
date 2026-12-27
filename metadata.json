@@ -1,0 +1,6 @@
+{
+  "name": "Shadow System Launcher",
+  "description": "Custom Home Launcher & Solo Leveling System theme engine with automatic framed icon skins, ambient violet-cyan edge lightning, brightness controls, synthesized System SFX, and ZIP icon pack export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

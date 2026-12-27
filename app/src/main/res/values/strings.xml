@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Shadow System Launcher</string>
+    <string name="qs_tile_label">Shadow System</string>
+    <string name="notification_listener_label">Shadow System Badge Listener</string>
+    <string name="system_status_online">SYSTEM ONLINE</string>
+    <string name="cd_app_drawer">Open Shadow App Drawer</string>
+    <string name="cd_system_console">Open System Control Console</string>
+    <string name="cd_icon_studio">Open Icon Pack Studio</string>
+    <string name="cd_search_apps">Search installed applications</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_mute_sfx">Toggle System SFX mute</string>
+    <string name="cd_test_sfx">Test System SFX pulse</string>
+    <string name="cd_lightning_toggle">Toggle edge lightning glow</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_pin_app">Pin or unpin app to home dock</string>
+    <string name="cd_set_default_launcher">Set Shadow System as default home launcher</string>
+    <string name="live_wallpaper_description">Animated Shadow System obsidian void with violet-cyan edge lightning, floating mana particles, and touch ripples.</string>
+</resources>
